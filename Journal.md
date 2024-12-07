@@ -23,7 +23,7 @@ Heute habe ich versucht das Titelvideo mit CSS zu Stylen. Geplant ist, dass wenn
 Ich habe weiter am CSS des Titelvideos gearbeitet. Es sieht noch nicht ganz wie geplant aus. Probleme sind, dass das Video nicht ganz Fullscreen ist und das wenn man die Webseite Rauszoomt das sich das Video in der Oberen rechten Ecke kleben bleibt.
 # 19.11.2024 - Titelvideo Styling
 Ich habe das CSS für das Titelvideo fast geschafft. Es funktioniert auf 100% Webseite Grösse wie geplant aber wenn man herauszoomt. Dann sieht das Titel-Video nicht mehr wie geplant aus.
-26.11.2024 - CSS Styling
+# 26.11.2024 - CSS Styling
 Ich habe heute das Titelvideo Styling fertig gemacht. Es sieht aus und verhaltet sich jetzt wie geplant. Dann habe ich noch mit dem Styling der Restlichen Seite begonnen.
-03.12.2024 - CSS Styling
+# 03.12.2024 - CSS Styling
 Heute habe ich am CSS weitergearbeitet. Und mir ist eine Idee in den Sinn gekommen: Oberhalb der Zutatenliste erstelle ich ein Feld in welches man eingeben kann wie viele Portionen man Kochen will und die Menge der Zutaten wird je nach Portionsanzahl angepasst.
